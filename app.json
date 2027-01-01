@@ -1,0 +1,9 @@
+{
+  "name": "apkito-jpg2png",
+  "applicationId": "com.apkito.jpg2png",
+  "versionCode": 1,
+  "versionName": "1.0.0",
+  "minSdk": 24,
+  "targetSdk": 35,
+  "keystore": "apkito"
+}
